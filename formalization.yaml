@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Contact laws and sharp thresholds for sequential polygonal spirals
+  description: >-
+    A sequential averaging rule gives an infinite polygonal path. For weakly
+    convex planar seeds, two strokes at the prescribed return determine every
+    later contact with a nonzero edge. The development gives a sharp delay
+    with its equality case and proves an optimal diameter bound for arbitrary
+    initial points in a real normed space.
+  authors:
+    - Fierthraix
+  responsible_maintainers:
+    - Fierthraix
+  license: MIT
+classification:
+  msc2020:
+    - 52C05
+    - 39A06
+sources:
+  - title: Contact laws and sharp thresholds for sequential polygonal spirals
+    id: https://github.com/Fierthraix/midpoint-spirals/blob/v1.0.0/research/contact-laws.pdf
+    type: original-proof
+    relationship: formalizes
+    note: Companion preprint. Page 14 maps the eight theorem statements to Lean declarations.
+  - title: Midpoint spirals
+    id: https://github.com/Fierthraix/midpoint-spirals/blob/v1.0.0/paper/midpoint-spirals.pdf
+    relationship: formalizes
+    note: Companion exposition of the fixed midpoint case.
+  - title: Problem 1679, solution and editorial discussion
+    id: https://smc.math.ca/wp-content/uploads/crux-pdfs/Crux_v18n08_Oct.pdf#page=27
+    location: Crux Mathematicorum 18 (1992), 248–250
+    relationship: background
+    note: Antecedents for the square limit, fixed fractions and regular polygons.
+  - title: Coefficients of ergodicity and the scrambling index
+    authors: [Mahmud Akelbek, Steve Kirkland]
+    id: https://mural.maynoothuniversity.ie/id/eprint/2060/1/SK_coefficients.pdf#page=20
+    location: Theorem 3.18
+    relationship: background
+    note: The scrambling index gives the known time scale for the corresponding graph.
+status:
+  scope: Midpoint.lean and Spiral.lean. The two axiom audits are separate from the library.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Midpoint.tendsto_destination
+      file: Midpoint.lean
+    - declaration: Spiral.local_iff
+      file: Spiral.lean
+    - declaration: Spiral.clean_iff_law
+      file: Spiral.lean
+    - declaration: Spiral.segment_iff_law
+      file: Spiral.lean
+    - declaration: Spiral.sharp_threshold
+      file: Spiral.lean
+    - declaration: Spiral.last_iff
+      file: Spiral.lean
+    - declaration: Spiral.distinct_threshold
+      file: Spiral.lean
+    - declaration: Spiral.window_contraction
+      file: Spiral.lean
+    - declaration: Spiral.mixing_span_optimal
+      file: Spiral.lean
+    - declaration: Spiral.mixing_factor_optimal
+      file: Spiral.lean
+    - declaration: Spiral.limiting_polygon
+      file: Spiral.lean
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Lean 4.24.0 and Mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+  notes: >-
+    Fierthraix contributed the construction and research questions. The Lean
+    proofs were written by OpenAI Codex. Proof provenance is AI.
+review:
+  status: self-assessed
+  notes: >-
+    The compiled library was audited for axiom dependencies across 203 public
+    theorems. No independent peer review or claim of priority.

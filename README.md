@@ -52,3 +52,11 @@ To run the numerical smoke tests, use `node tests/check.cjs` with Node.js 20 or 
 ## Prior work
 
 Len Bos and Bill Sands posed the [square problem in 1991](https://smc.math.ca/wp-content/uploads/crux-pdfs/Crux_v17n08_Oct.pdf#page=17). The [1992 solution and editorial discussion](https://smc.math.ca/wp-content/uploads/crux-pdfs/Crux_v18n08_Oct.pdf#page=27) in *Crux Mathematicorum* include the [regular polygon generalization](https://smc.math.ca/wp-content/uploads/crux-pdfs/Crux_v18n08_Oct.pdf#page=29). “Midpoint spiral” here is a descriptive name for that sequential rule.
+
+## Formalization and credits
+
+The complete development is in [Midpoint.lean](Midpoint.lean) and [Spiral.lean](Spiral.lean). Import `Spiral` for both. The two audit files are separate checks. The [formalization record](formalization.yaml) lists the main results, sources and proof provenance.
+
+Fierthraix supplied the drawing rule, the square example and the research questions. OpenAI Codex developed the proofs, formalization and exposition. The code was checked with Lean 4.24.0 and the pinned Mathlib revision. The papers are preprints. Independent peer review and publication priority remain open.
+
+The [MIT license](LICENSE) covers the Lean source and build files. The papers, figures and offline viewer are outside the scope of this license.
