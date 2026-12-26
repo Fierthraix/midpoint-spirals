@@ -6,6 +6,14 @@ Start at the lower right of a square. Draw to the midpoint of the left side, the
 
 [Illustrated paper](paper/midpoint-spirals.pdf) · [Lean proofs](Midpoint.lean) · [Proof guide](PROOFS.md) · [Offline viewer](viewer/index.html)
 
+## Which strokes can ever meet?
+
+[Contact laws and sharp thresholds for sequential polygonal spirals](research/contact-laws.pdf) · [Research guide](RESEARCH.md) · [Lean proofs](Spiral.lean)
+
+Choose any strictly convex polygon in cyclic order. Each time the pen returns to an old stroke, choose any point strictly between its ends. You can change that choice at every step. The line through stroke 1 meets exactly three later strokes, numbered 2, $n$ and $n+1$. The same rule holds after any starting stroke. For the original square that means 2, 4 and 5.
+
+The second paper also treats repeated points and straight sides, gives an exact test on the two strokes at the return, and proves optimal waiting times. It shows how one square can give either a finite path length and one limit or infinite length and four limiting vertices, with the same list of contacts.
+
 ## Why the limit is off center
 
 Number the vertices clockwise from the lower left. For the square they are $(-1,-1), (-1,1), (1,1), (1,-1)$. Each subsequent point satisfies
@@ -34,9 +42,10 @@ With Lean managed by Elan, run these commands in the repository root.
 lake exe cache get $(awk '/^import Mathlib\./{print $2}' Midpoint.lean | sort -u)
 lake build
 lake env lean Audit.lean
+lake env lean SpiralAudit.lean
 ```
 
-The Lean toolchain and Mathlib revision are pinned. [PROOFS.md](PROOFS.md) maps the main results to declarations. The companion [audit](Audit.lean) reports the axiom dependencies of the public theorems.
+The Lean toolchain and Mathlib revision are pinned. [PROOFS.md](PROOFS.md) maps the main results to declarations. [RESEARCH.md](RESEARCH.md) covers the variable-ratio extension. The [first audit](Audit.lean) and [second audit](SpiralAudit.lean) report the axiom dependencies of the public theorems.
 
 To run the numerical smoke tests, use `node tests/check.cjs` with Node.js 20 or later. To regenerate the paper, run `typst compile paper/main.typ midpoint-spirals.pdf`. The figures are included. Regenerate them with `python3 paper/figures.py`. The original PDF was typeset with Typst 0.15.1. Font substitutions can affect the layout.
 

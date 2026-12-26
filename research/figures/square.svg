@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 119" width="630" height="119" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="6.0000,112.0000 6.0000,6.0000 112.0000,6.0000 112.0000,112.0000" fill="#f2f6fb"/>
+<path d="M6.0000,112.0000 L6.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M6.0000,6.0000 L112.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M112.0000,6.0000 L112.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M112.0000,112.0000 L6.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M112.0000,112.0000 L6.0000,59.0000" stroke="#1156ab" stroke-width="3" />
+<circle cx="6.0000" cy="59.0000" r="4.7" fill="#1156ab" stroke="white" stroke-width="1.25"/>
+<polygon points="134.0000,112.0000 134.0000,6.0000 240.0000,6.0000 240.0000,112.0000" fill="#f2f6fb"/>
+<path d="M134.0000,112.0000 L134.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M134.0000,6.0000 L240.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M240.0000,6.0000 L240.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M240.0000,112.0000 L134.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M240.0000,112.0000 L134.0000,59.0000" stroke="#1156ab" stroke-width="3" />
+<path d="M134.0000,59.0000 L187.0000,6.0000" stroke="#007d70" stroke-width="3" />
+<circle cx="187.0000" cy="6.0000" r="4.7" fill="#007d70" stroke="white" stroke-width="1.25"/>
+<polygon points="262.0000,112.0000 262.0000,6.0000 368.0000,6.0000 368.0000,112.0000" fill="#f2f6fb"/>
+<path d="M262.0000,112.0000 L262.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M262.0000,6.0000 L368.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M368.0000,6.0000 L368.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M368.0000,112.0000 L262.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M368.0000,112.0000 L262.0000,59.0000" stroke="#1156ab" stroke-width="3" />
+<path d="M262.0000,59.0000 L315.0000,6.0000" stroke="#007d70" stroke-width="3" />
+<path d="M315.0000,6.0000 L368.0000,59.0000" stroke="#608198" stroke-width="2" />
+<circle cx="368.0000" cy="59.0000" r="4.7" fill="#608198" stroke="white" stroke-width="1.25"/>
+<polygon points="390.0000,112.0000 390.0000,6.0000 496.0000,6.0000 496.0000,112.0000" fill="#f2f6fb"/>
+<path d="M390.0000,112.0000 L390.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M390.0000,6.0000 L496.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M496.0000,6.0000 L496.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M496.0000,112.0000 L390.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M496.0000,112.0000 L390.0000,59.0000" stroke="#1156ab" stroke-width="3" />
+<path d="M390.0000,59.0000 L443.0000,6.0000" stroke="#007d70" stroke-width="3" />
+<path d="M443.0000,6.0000 L496.0000,59.0000" stroke="#608198" stroke-width="2" />
+<path d="M496.0000,59.0000 L443.0000,85.5000" stroke="#c84624" stroke-width="3" />
+<circle cx="443.0000" cy="85.5000" r="4.7" fill="#c84624" stroke="white" stroke-width="1.25"/>
+<polygon points="518.0000,112.0000 518.0000,6.0000 624.0000,6.0000 624.0000,112.0000" fill="#f2f6fb"/>
+<path d="M518.0000,112.0000 L518.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M518.0000,6.0000 L624.0000,6.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M624.0000,6.0000 L624.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M624.0000,112.0000 L518.0000,112.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M624.0000,112.0000 L518.0000,59.0000" stroke="#1156ab" stroke-width="3" />
+<path d="M518.0000,59.0000 L571.0000,6.0000" stroke="#007d70" stroke-width="3" />
+<path d="M571.0000,6.0000 L624.0000,59.0000" stroke="#608198" stroke-width="2" />
+<path d="M624.0000,59.0000 L571.0000,85.5000" stroke="#c84624" stroke-width="3" />
+<path d="M571.0000,85.5000 L544.5000,32.5000" stroke="#c84624" stroke-width="3" />
+<circle cx="544.5000" cy="32.5000" r="4.7" fill="#c84624" stroke="white" stroke-width="1.25"/>
+<circle cx="571.0000" cy="85.5000" r="3.8" fill="#c84624" stroke="white" stroke-width="1.25"/>
+</svg>

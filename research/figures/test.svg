@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 159" width="590" height="159" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6.0000,44.0000 L286.0000,44.0000" stroke="#608198" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M243.0000,44.0000 L262.0000,126.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M262.0000,126.0000 L121.0000,147.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M121.0000,147.0000 L27.0000,97.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M39.0000,44.0000 L243.0000,44.0000" stroke="#1156ab" stroke-width="3.5" />
+<path d="M27.0000,97.0000 L122.0000,44.0000" stroke="#c84624" stroke-width="1.9" />
+<circle cx="39.0000" cy="44.0000" r="4.2" fill="#1156ab" stroke="white" stroke-width="1.25"/>
+<circle cx="243.0000" cy="44.0000" r="4.2" fill="#1156ab" stroke="white" stroke-width="1.25"/>
+<circle cx="262.0000" cy="126.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="121.0000" cy="147.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="27.0000" cy="97.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="122.0000" cy="44.0000" r="4.2" fill="#c84624" stroke="white" stroke-width="1.25"/>
+<path d="M306.0000,44.0000 L586.0000,44.0000" stroke="#608198" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M543.0000,44.0000 L562.0000,126.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M562.0000,126.0000 L421.0000,12.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M421.0000,12.0000 L327.0000,97.0000" stroke="#162c42" stroke-width="1.8" />
+<path d="M339.0000,44.0000 L543.0000,44.0000" stroke="#1156ab" stroke-width="3.5" />
+<path d="M327.0000,97.0000 L422.0000,44.0000" stroke="#c84624" stroke-width="1.9" />
+<circle cx="339.0000" cy="44.0000" r="4.2" fill="#1156ab" stroke="white" stroke-width="1.25"/>
+<circle cx="543.0000" cy="44.0000" r="4.2" fill="#1156ab" stroke="white" stroke-width="1.25"/>
+<circle cx="562.0000" cy="126.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="421.0000" cy="12.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="327.0000" cy="97.0000" r="4.2" fill="#162c42" stroke="white" stroke-width="1.25"/>
+<circle cx="422.0000" cy="44.0000" r="4.2" fill="#c84624" stroke="white" stroke-width="1.25"/>
+<circle cx="460.5789" cy="44.0000" r="5.4" fill="#c84624" stroke="white" stroke-width="1.25"/>
+<circle cx="385.6118" cy="44.0000" r="5.4" fill="#c84624" stroke="white" stroke-width="1.25"/>
+</svg>
