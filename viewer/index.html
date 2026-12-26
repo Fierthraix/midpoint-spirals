@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midpoint Spirals</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="drawing.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+<h1><img src="mark.svg" width="36" height="36" alt="">Midpoint Spirals</h1>
+<nav><button id="math" data-icon="book">The math</button>
+<button class="dark" id="export" data-icon="download">Export SVG</button></nav>
+</header>
+<main>
+<section id="plot" aria-label="Drawing">
+<canvas id="art" tabindex="0" aria-label="Midpoint spiral. Drag to pan, scroll to zoom. Use plus and minus to zoom, zero to fit."></canvas>
+<div class="plotName"><span id="name"></span><span id="count"></span></div><output id="stepInfo" hidden></output>
+<div class="zoom">
+<button id="out" data-icon="minus" title="Zoom out"></button>
+<button id="scale" title="Reset view">100%</button>
+<button id="in" data-icon="plus" title="Zoom in"></button>
+<i></i><button id="fit" data-icon="frame" title="Fit drawing"></button>
+</div>
+<button id="expandView" data-icon="expand" title="Expand drawing"></button>
+</section>
+<aside>
+<section>
+<div class="line"><label for="sides">Polygon sides</label>
+<div class="stepper"><button data-for="sides" data-d="-1" title="Fewer sides" data-icon="minus"></button>
+<input type="number" id="sides" min="3" max="10000" value="4" inputmode="numeric">
+<button data-for="sides" data-d="1" title="More sides" data-icon="plus"></button></div>
+</div>
+<div id="presets" aria-label="Polygon presets"></div>
+<div class="line it"><label for="steps">Iterations</label>
+<div class="stepper"><button data-for="steps" data-d="-1" title="One fewer iteration" data-icon="minus"></button>
+<input type="number" id="steps" min="0" max="100000" value="24" inputmode="numeric">
+<button data-for="steps" data-d="1" title="One more iteration" data-icon="plus"></button></div>
+</div>
+<input type="range" id="slide" min="0" max="64" value="24" aria-label="Adjust iterations">
+<div class="actions">
+<button id="animate" data-icon="play"><span>Animate</span></button>
+<button id="restart" title="Return to the outer polygon" data-icon="reset"></button>
+</div>
+</section>
+<section class="options">
+<div class="line"><h2>Fill</h2><div id="colors" role="group" aria-label="Fill color"></div></div>
+<label class="line" for="dots">Midpoints<input id="dots" type="checkbox" role="switch"></label>
+<label class="line" for="guide">Highlight last step<input id="guide" type="checkbox" role="switch"></label>
+<label class="line" for="origin">Mark origin<input id="origin" type="checkbox" role="switch"></label>
+<label class="line" for="point"><span class="pointLabel">Limit point</span><input id="point" type="checkbox" role="switch" checked></label>
+</section>
+<section id="results">
+<div class="line"><div><h2>Limit coordinates</h2><output id="coords"></output></div>
+<button id="focus" title="Zoom to the limit point" data-icon="target"></button></div>
+<div class="formula" id="explain"></div>
+</section>
+</aside>
+</main>
+<dialog id="notes">
+<div class="dialogBody">
+<button id="closeNotes" title="Close" data-icon="close"></button>
+<h2>Where the spiral ends</h2>
+<p>Start at the lower right. Aim for the midpoint of each side in clockwise order, beginning on the left. At step <em>n</em>, aim for the midpoint of your first stroke.</p>
+<div class="equation">p<sub>k+n</sub> = (p<sub>k</sub> + p<sub>k+1</sub>) / 2</div>
+<p>Number the vertices clockwise from the lower left. Give p<sub>0</sub> one vote and every other vertex two. Each new midpoint takes one vote from each parent, keeping the weighted average fixed.</p>
+<div class="equation">L = −p<sub>0</sub> / (2n − 1)</div>
+<p>The polygon is centered at the origin. Its bottom edge lies at <em>y</em> = −1, so the lower-left vertex is (−tan(π/<em>n</em>), −1).</p>
+<p id="personal"></p>
+<p class="meta">This construction appeared in <a href="https://smc.math.ca/wp-content/uploads/crux-pdfs/Crux_v18n08_Oct.pdf#page=29" target="_blank" rel="noopener noreferrer">Crux Mathematicorum</a> in 1992. The paper includes the convergence proof and a guide to the Lean theorems.</p>
+<div class="links"><a class="dark" href="../paper/midpoint-spirals.pdf" target="_blank" rel="noopener" data-icon="book">Read paper</a><a href="../Midpoint.lean" download data-icon="download">Lean proofs</a></div>
+</div>
+</dialog>
+</body></html>
